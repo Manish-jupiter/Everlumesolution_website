@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, ElementRef, inject, signal, ViewChild } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 
@@ -22,9 +22,13 @@ interface ArticleStage {
 })
 export class EnterpriseAgenticAi {
   private readonly route = inject(ActivatedRoute);
+  @ViewChild('articleContents', { static: true })
+  private readonly articleContents!: ElementRef<HTMLElement>;
+
   readonly activeFragment = toSignal(this.route.fragment, {
     initialValue: this.route.snapshot.fragment,
   });
+  readonly showBackToMenu = signal(false);
 
   readonly introduction = [
     'Most enterprises have spent the past couple of years experimenting with AI. Teams have explored copilots, tested intelligent assistants and identified opportunities to automate routine activities.',
@@ -164,4 +168,18 @@ export class EnterpriseAgenticAi {
     'That is how enterprises can move from AI experimentation to operational outcomes.',
     'And that is the opportunity for 2027: making AI a practical, accountable and valuable part of everyday business operations.',
   ];
+
+  onSectionNavigationClick(): void {
+    this.showBackToMenu.set(true);
+  }
+
+  returnToNavigationMenu(): void {
+    this.showBackToMenu.set(false);
+    this.articleContents.nativeElement.scrollIntoView({
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ? 'auto'
+        : 'smooth',
+      block: 'start',
+    });
+  }
 }

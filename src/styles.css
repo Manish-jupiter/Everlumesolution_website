@@ -26,6 +26,60 @@ html {
   }
 }
 
+.article-back-to-menu {
+  position: fixed;
+  z-index: 1200;
+  left: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  max-width: calc(100vw - 2rem);
+  padding: 0.75rem 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #10224b, #1b3a8f);
+  box-shadow: 0 12px 32px rgba(16, 34, 75, 0.28);
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  animation: article-back-to-menu-enter 180ms ease-out both;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.article-back-to-menu:hover {
+  box-shadow: 0 16px 36px rgba(16, 34, 75, 0.36);
+  transform: translate(-50%, -2px);
+}
+
+.article-back-to-menu:focus-visible {
+  outline: 3px solid #e87722;
+  outline-offset: 3px;
+}
+
+@keyframes article-back-to-menu-enter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .article-back-to-menu {
+    animation: none;
+    transition: none;
+  }
+}
+
 /* =========================================================
    CUSTOM SCROLLBARS â€” themed to the Everlume palette
    (orange #E87722 â†’ navy #1B3A8F gradient, subtle track).

@@ -38,23 +38,40 @@
       </div>
     </section>
 
-    <nav class="article-contents" aria-label="In this article">
+    <nav
+      #articleContents
+      class="article-contents"
+      id="article-contents"
+      aria-label="In this article"
+    >
       <div class="article-contents__label">
         <i class="ph ph-list-bullets" aria-hidden="true"></i>
         <span>In this article</span>
       </div>
       <div class="article-contents__links">
         @for (stage of stages; track stage.id) {
-          <a [routerLink]="[]" [fragment]="stage.id">
+          <a
+            [routerLink]="[]"
+            [fragment]="stage.id"
+            (click)="onSectionNavigationClick()"
+          >
             <span>{{ stage.number }}</span>
             {{ stage.title }}
           </a>
         }
-        <a [routerLink]="[]" fragment="2027-journey">
+        <a
+          [routerLink]="[]"
+          fragment="2027-journey"
+          (click)="onSectionNavigationClick()"
+        >
           <span>→</span>
           The 2027 journey
         </a>
-        <a [routerLink]="[]" fragment="make-it-real">
+        <a
+          [routerLink]="[]"
+          fragment="make-it-real"
+          (click)="onSectionNavigationClick()"
+        >
           <span>→</span>
           Make AI operational
         </a>
@@ -158,4 +175,15 @@
       </div>
     </section>
   </div>
+
+  @if (showBackToMenu()) {
+    <button
+      class="article-back-to-menu"
+      type="button"
+      (click)="returnToNavigationMenu()"
+    >
+      <i class="ph ph-arrow-up" aria-hidden="true"></i>
+      Back to menu
+    </button>
+  }
 </main>

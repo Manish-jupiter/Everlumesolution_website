@@ -359,6 +359,7 @@
   position: sticky;
   z-index: 10;
   top: 84px;
+  scroll-margin-top: 110px;
   display: flex;
   width: min(100% - 3rem, 1220px);
   align-items: center;

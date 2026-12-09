@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, ElementRef, inject, signal, ViewChild } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 
@@ -43,9 +43,13 @@ interface LeaderOutcome {
 })
 export class EnterpriseAgenticAiAction {
   private readonly route = inject(ActivatedRoute);
+  @ViewChild('articleIndex', { static: true })
+  private readonly articleIndex!: ElementRef<HTMLElement>;
+
   readonly activeFragment = toSignal(this.route.fragment, {
     initialValue: this.route.snapshot.fragment,
   });
+  readonly showBackToMenu = signal(false);
   readonly activeSectorId = signal('telecom');
   readonly isSectorExpanded = signal(false);
 
@@ -326,5 +330,19 @@ export class EnterpriseAgenticAiAction {
 
   toggleSectorStory(): void {
     this.isSectorExpanded.update(expanded => !expanded);
+  }
+
+  onSectionNavigationClick(): void {
+    this.showBackToMenu.set(true);
+  }
+
+  returnToNavigationMenu(): void {
+    this.showBackToMenu.set(false);
+    this.articleIndex.nativeElement.scrollIntoView({
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ? 'auto'
+        : 'smooth',
+      block: 'start',
+    });
   }
 }

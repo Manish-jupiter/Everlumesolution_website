@@ -64,7 +64,12 @@
     }
   </section> -->
 
-  <nav class="action-index" aria-label="Article sections">
+  <nav
+    #articleIndex
+    class="action-index"
+    id="article-index"
+    aria-label="Article sections"
+  >
     <span class="action-index__label">On this page</span>
     <div class="action-index__links">
       @for (item of navigation; track item.id) {
@@ -72,6 +77,7 @@
           [routerLink]="[]"
           [fragment]="item.id"
           [class.is-active]="activeFragment() === item.id"
+          (click)="onSectionNavigationClick()"
         >
           {{ item.label }}
           <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
@@ -343,4 +349,15 @@
       <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
     </a>
   </footer>
+
+  @if (showBackToMenu()) {
+    <button
+      class="article-back-to-menu"
+      type="button"
+      (click)="returnToNavigationMenu()"
+    >
+      <i class="ph ph-arrow-up" aria-hidden="true"></i>
+      Back to menu
+    </button>
+  }
 </main>
