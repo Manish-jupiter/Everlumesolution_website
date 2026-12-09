@@ -154,6 +154,14 @@
   transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
     visibility 0s;
 }
+.site-nav__item:last-child .site-nav__dropdown {
+  left: auto;
+  right: 0;
+  transform: translateY(-8px);
+}
+.site-nav__item:last-child.is-open .site-nav__dropdown {
+  transform: translateY(0);
+}
 .site-nav__dropdown ul {
   list-style: none;
   padding: 0;

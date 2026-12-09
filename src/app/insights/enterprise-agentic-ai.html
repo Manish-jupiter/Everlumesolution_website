@@ -1,0 +1,161 @@
+<main class="insight-article">
+  <header class="article-hero">
+    <img
+      class="article-hero__image"
+      src="Images/utilities-hero.jpg"
+      alt="Digital brain formed from circuit traces, representing connected enterprise AI systems"
+      fetchpriority="high"
+    />
+    <div class="article-hero__shade"></div>
+    <div class="article-hero__content">
+      <h1>
+        Enterprise Agentic AI in 2027:
+        <span>From Pilots to Operational Outcomes</span>
+      </h1>
+      <p class="article-hero__dek">The Next Chapter Is Execution</p>
+      <div class="article-hero__signature">
+        <!-- <span class="article-hero__signature-mark" aria-hidden="true">E</span> -->
+        <span>EverLume Solutions</span>
+        <span class="article-hero__signature-rule"></span>
+        <span>Illuminate Next</span>
+      </div>
+    </div>
+    <div class="article-hero__orb article-hero__orb--one" aria-hidden="true"></div>
+    <div class="article-hero__orb article-hero__orb--two" aria-hidden="true"></div>
+  </header>
+
+  <div class="article-shell">
+    <section class="article-intro" id="article-introduction">
+      <div class="article-intro__heading">
+        <span class="article-kicker">The opportunity</span>
+        <h2>Make AI part of how work gets done.</h2>
+        <span class="article-intro__line" aria-hidden="true"></span>
+      </div>
+      <div class="article-intro__copy">
+        @for (paragraph of introduction; track $index) {
+          <p>{{ paragraph }}</p>
+        }
+      </div>
+    </section>
+
+    <nav class="article-contents" aria-label="In this article">
+      <div class="article-contents__label">
+        <i class="ph ph-list-bullets" aria-hidden="true"></i>
+        <span>In this article</span>
+      </div>
+      <div class="article-contents__links">
+        @for (stage of stages; track stage.id) {
+          <a [routerLink]="[]" [fragment]="stage.id">
+            <span>{{ stage.number }}</span>
+            {{ stage.title }}
+          </a>
+        }
+        <a [routerLink]="[]" fragment="2027-journey">
+          <span>→</span>
+          The 2027 journey
+        </a>
+        <a [routerLink]="[]" fragment="make-it-real">
+          <span>→</span>
+          Make AI operational
+        </a>
+      </div>
+    </nav>
+
+    <div class="article-stages">
+      @for (stage of stages; track stage.id; let i = $index) {
+        <section
+          class="article-stage"
+          [class.article-stage--reverse]="i % 2 === 1"
+          [class.article-stage--targeted]="activeFragment() === stage.id"
+          [id]="stage.id"
+        >
+          <figure class="article-stage__visual">
+            <img [src]="stage.image" [alt]="stage.imageAlt" loading="lazy" decoding="async" />
+            <div class="article-stage__visual-shade"></div>
+            <figcaption class="article-stage__visual-caption">
+              <span>STAGE</span>
+              <strong>{{ stage.number }}</strong>
+              <span class="article-stage__visual-rule"></span>
+              <span>FROM PILOT TO PRACTICE</span>
+            </figcaption>
+            <span class="article-stage__visual-orbit" aria-hidden="true"></span>
+          </figure>
+
+          <div class="article-stage__copy">
+            <div class="article-stage__eyebrow">
+              <span class="article-stage__number">{{ stage.number }}</span>
+              <span>Stage {{ i + 1 }} of 6</span>
+            </div>
+            <h2>{{ stage.title }}</h2>
+            @for (paragraph of stage.paragraphs; track $index) {
+              <p>{{ paragraph }}</p>
+            }
+            @if (stage.callout) {
+              <blockquote class="article-callout">
+                <span class="article-callout__mark" aria-hidden="true">“</span>
+                <p>{{ stage.callout }}</p>
+              </blockquote>
+            }
+            @if (stage.closing) {
+              <p>{{ stage.closing }}</p>
+            }
+          </div>
+        </section>
+      }
+    </div>
+  </div>
+
+  <section
+    class="article-journey"
+    [class.article-journey--targeted]="activeFragment() === '2027-journey'"
+    id="2027-journey"
+  >
+    <div class="article-journey__inner">
+      <div class="article-journey__header">
+        <span class="article-kicker">A practical roadmap</span>
+        <h2>What the 2027 Journey Should Look Like</h2>
+        <p>A practical roadmap should be driven by results, not by arbitrary deployment dates.</p>
+      </div>
+      <div class="article-journey__body">
+        <p class="article-journey__prompt">The journey can be broken down into four steps:</p>
+        <ol class="journey-steps">
+          @for (step of roadmap; track $index; let i = $index) {
+            <li class="journey-step">
+              <span class="journey-step__number">0{{ i + 1 }}</span>
+              <p>{{ step }}</p>
+              <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+            </li>
+          }
+        </ol>
+        <div class="journey-notes">
+          @for (paragraph of journeyParagraphs; track $index) {
+            <p>{{ paragraph }}</p>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="article-shell">
+    <section
+      class="article-ending"
+      [class.article-ending--targeted]="activeFragment() === 'make-it-real'"
+      id="make-it-real"
+    >
+      <div class="article-ending__visual" aria-hidden="true">
+        <img src="Images/image_003.jpg" alt="" loading="lazy" decoding="async" />
+        <span class="article-ending__glow"></span>
+        <span class="article-ending__orbit article-ending__orbit--one"></span>
+        <span class="article-ending__orbit article-ending__orbit--two"></span>
+      </div>
+      <div class="article-ending__content">
+        <span class="article-kicker">From experimentation to outcomes</span>
+        <h2>Make 2027 the Year AI Becomes Part of the Business</h2>
+        @for (paragraph of conclusion; track $index) {
+          <p>{{ paragraph }}</p>
+        }
+        <p class="article-ending__brand">EverLume Solutions <span>— Illuminate Next.</span></p>
+      </div>
+    </section>
+  </div>
+</main>

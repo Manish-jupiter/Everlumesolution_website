@@ -46,6 +46,32 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./contact-us/contact-us').then((m) => m.ContactUs),
   },
+  {
+    path: 'insights/enterprise-agentic-ai-in-2027',
+    loadComponent: () =>
+      import('./insights/enterprise-agentic-ai').then(
+        (m) => m.EnterpriseAgenticAi,
+      ),
+    title: 'Enterprise Agentic AI in 2027: From Pilots to Operational Outcomes | EverLume Solutions',
+  },
+  {
+    path: 'insights/article-1',
+    redirectTo: 'insights/enterprise-agentic-ai-in-2027',
+    pathMatch: 'full',
+  },
+  {
+    path: 'insights/enterprise-agentic-ai-turning-intelligence-into-action',
+    loadComponent: () =>
+      import('./insights/enterprise-agentic-ai-action').then(
+        (m) => m.EnterpriseAgenticAiAction,
+      ),
+    title: 'Enterprise Agentic AI: Turning Intelligence into Action | EverLume Solutions',
+  },
+  {
+    path: 'insights/article-2',
+    redirectTo: 'insights/enterprise-agentic-ai-turning-intelligence-into-action',
+    pathMatch: 'full',
+  },
 
   // Footer > Company
   {

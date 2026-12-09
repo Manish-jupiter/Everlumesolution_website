@@ -108,6 +108,22 @@ export class Header implements OnInit, OnDestroy {
     { label: 'Career', icon: 'ph-briefcase', link: '/career' },
     { label: 'About Us', icon: 'ph-info', link: '/about-us' },
     { label: 'Contact Us', icon: 'ph-envelope-simple', link: '/contact-us' },
+    {
+      label: 'Insights',
+      icon: 'ph-lightbulb',
+      children: [
+        {
+          label: 'Enterprise Agentic AI in 2027',
+          icon: 'ph-article',
+          link: '/insights/enterprise-agentic-ai-in-2027',
+        },
+        {
+          label: 'Turning Intelligence into Action',
+          icon: 'ph-article',
+          link: '/insights/enterprise-agentic-ai-turning-intelligence-into-action',
+        },
+      ],
+    },
   ];
 
   /** Which parent index (if any) has its dropdown/accordion currently open. */

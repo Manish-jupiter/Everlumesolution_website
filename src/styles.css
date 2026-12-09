@@ -20,6 +20,12 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* =========================================================
    CUSTOM SCROLLBARS â€” themed to the Everlume palette
    (orange #E87722 â†’ navy #1B3A8F gradient, subtle track).

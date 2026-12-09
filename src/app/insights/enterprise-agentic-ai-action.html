@@ -1,0 +1,346 @@
+<main class="action-article">
+  <header class="action-hero">
+    <div class="action-hero__grid" aria-hidden="true"></div>
+    <div class="action-hero__inner">
+      <div class="action-hero__copy">
+        <p class="action-eyebrow">
+          <span class="action-eyebrow__pulse"></span>
+          Enterprise AI / Insights
+        </p>
+        <h1>
+          Enterprise Agentic AI:
+          <span>Turning Intelligence into Action</span>
+        </h1>
+        <p class="action-hero__summary">{{ heroSummary }}</p>
+        <div class="action-hero__actions">
+          <a class="action-button" [routerLink]="[]" fragment="opportunity">
+            Explore the approach
+            <i class="ph ph-arrow-down-right" aria-hidden="true"></i>
+          </a>
+          <span>Interpret <b>·</b> Coordinate <b>·</b> Take action</span>
+        </div>
+      </div>
+
+      <div class="action-hero__visual">
+        <img
+          src="Images/image_025.jpg"
+          alt="Team collaborating around computers in a shared digital workspace"
+          fetchpriority="high"
+        />
+        <span class="action-hero__visual-label">
+          <i class="ph ph-sparkle" aria-hidden="true"></i>
+          Intelligence in the workflow
+        </span>
+        <div class="action-hero__visual-card">
+          <span class="action-hero__visual-icon">
+            <i class="ph ph-arrows-left-right" aria-hidden="true"></i>
+          </span>
+          <div>
+            <small>FROM INSIGHT TO OUTCOME</small>
+            <strong>People, platforms and AI — working together</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="action-hero__footer">
+      <span>From AI experimentation</span>
+      <span class="action-hero__footer-line"></span>
+      <span>To AI execution</span>
+    </div>
+  </header>
+
+  <!-- <section class="action-results" aria-label="EverLume reports use case outcomes">
+    <div class="action-results__intro">
+      <span class="action-kicker">Impact in practice</span>
+      <p>EverLume reports</p>
+    </div>
+    @for (outcome of outcomes; track outcome.sector) {
+      <div class="action-result">
+        <strong>{{ outcome.value }}</strong>
+        <span>{{ outcome.label }}</span>
+        <small>{{ outcome.sector }}</small>
+      </div>
+    }
+  </section> -->
+
+  <nav class="action-index" aria-label="Article sections">
+    <span class="action-index__label">On this page</span>
+    <div class="action-index__links">
+      @for (item of navigation; track item.id) {
+        <a
+          [routerLink]="[]"
+          [fragment]="item.id"
+          [class.is-active]="activeFragment() === item.id"
+        >
+          {{ item.label }}
+          <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      }
+    </div>
+  </nav>
+
+  <section class="action-opportunity action-section" id="opportunity">
+    <div class="action-opportunity__header">
+      <div class="action-opportunity__heading">
+        <span class="action-kicker">01 / The enterprise opportunity</span>
+        <h2>The Enterprise <em>Opportunity</em></h2>
+      </div>
+      <div class="action-opportunity__intro">
+        @for (paragraph of introduction; track $index) {
+          <p>{{ paragraph }}</p>
+        }
+      </div>
+    </div>
+    <div class="action-opportunity__body">
+      @for (paragraph of opportunity; track $index) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+    <div class="action-flow" role="list" aria-label="How agentic workflows work">
+      <div class="action-flow__step" role="listitem">
+        <span>01</span>
+        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+        <strong>Interpret a business event</strong>
+        <small>Gather the relevant information</small>
+      </div>
+      <i class="ph ph-arrow-right action-flow__arrow" aria-hidden="true"></i>
+      <div class="action-flow__step" role="listitem">
+        <span>02</span>
+        <i class="ph ph-brain" aria-hidden="true"></i>
+        <strong>Assess the situation</strong>
+        <small>Identify patterns and correlate information from different sources</small>
+      </div>
+      <i class="ph ph-arrow-right action-flow__arrow" aria-hidden="true"></i>
+      <div class="action-flow__step" role="listitem">
+        <span>03</span>
+        <i class="ph ph-lightning" aria-hidden="true"></i>
+        <strong>Determine the next appropriate action</strong>
+        <small>Interact with enterprise systems and coordinate with other agents or teams</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="action-approach action-section" id="approach">
+    <div class="action-section__heading">
+      <span class="action-kicker">02 / Our approach</span>
+      <h2>EverLume’s Approach to <em>Agentic AI</em></h2>
+      <p>
+        At EverLume, we see Agentic AI as an integral part of the enterprise operating
+        environment, not simply another feature added to an application. Our
+        solutions are designed to work with existing enterprise platforms, including
+        OSS/BSS, CRM, billing, network management, service assurance, workforce
+        management and customer engagement systems. This allows AI agents to operate
+        within established business processes rather than creating another layer of
+        disconnected technology.
+      </p>
+    </div>
+    <div class="action-principles">
+      @for (principle of principles; track principle.title; let i = $index) {
+        <article class="action-principle">
+          <span class="action-principle__number">0{{ i + 1 }}</span>
+          <div class="action-principle__icon">
+            <i class="ph" [class]="principle.icon" aria-hidden="true"></i>
+          </div>
+          <h3>{{ principle.title }}</h3>
+          <p>{{ principle.description }}</p>
+          <span class="action-principle__rule"></span>
+        </article>
+      }
+    </div>
+    <aside class="action-data-note">
+      <i class="ph ph-database" aria-hidden="true"></i>
+      <p>{{ dataFoundation }}</p>
+    </aside>
+  </section>
+
+  <section class="action-industries action-section" id="industries">
+    <div class="action-industry-intro">
+      <span class="action-kicker">03 / Industry applications</span>
+      <h2>AI at work <em>across industries</em></h2>
+    </div>
+    <div class="action-industry-explorer">
+      <nav class="action-industry-list" aria-label="Choose an industry">
+        @for (sector of sectors; track sector.id) {
+          <button
+            type="button"
+            [class.is-active]="activeSectorId() === sector.id"
+            [attr.aria-pressed]="activeSectorId() === sector.id"
+            aria-controls="industry-content"
+            (click)="selectSector(sector.id)"
+          >
+            <span class="action-industry-list__number">{{ sector.number }}</span>
+            <span class="action-industry-list__title">{{ sector.shortTitle }}</span>
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+          </button>
+        }
+      </nav>
+      <div class="action-industry-stage">
+        @for (sector of sectors; track sector.id) {
+          @if (activeSectorId() === sector.id) {
+            <article
+              class="action-sector"
+              id="industry-content"
+              [attr.aria-labelledby]="'industry-title-' + sector.id"
+            >
+              <header class="action-sector__heading">
+                <span class="action-kicker">
+                  {{ sector.number }} / {{ sector.shortTitle }}
+                </span>
+                <h3 [id]="'industry-title-' + sector.id">{{ sector.title }}</h3>
+              </header>
+              <div class="action-sector__body">
+                <div class="action-sector__copy" id="industry-story-copy">
+                  @for (paragraph of sector.paragraphs; track $index) {
+                    @if (isSectorExpanded() || $index < 4) {
+                      <p>{{ paragraph }}</p>
+                    }
+                  }
+                  @if (sector.paragraphs.length > 4) {
+                    <button
+                      type="button"
+                      class="action-sector__toggle"
+                      [attr.aria-expanded]="isSectorExpanded()"
+                      aria-controls="industry-story-copy"
+                      (click)="toggleSectorStory()"
+                    >
+                      {{ isSectorExpanded() ? 'Show less' : 'Read more' }}
+                      <i class="ph ph-arrow-down" aria-hidden="true"></i>
+                    </button>
+                  }
+                </div>
+                <aside class="action-sector__visual">
+                  <figure>
+                    <img
+                      [src]="sector.image"
+                      [alt]="sector.imageAlt"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="action-sector__image-index">{{ sector.number }}</span>
+                  </figure>
+                  @if (sector.outcome) {
+                    <div class="action-sector__outcome">
+                      <span>EverLume reports</span>
+                      <strong>{{ sector.outcome }}</strong>
+                      <small>{{ sector.outcomeLabel }}</small>
+                    </div>
+                  } @else {
+                    <div class="action-sector__outcome action-sector__outcome--focus">
+                      <span>Industry focus</span>
+                      <strong>Customer experience</strong>
+                    </div>
+                  }
+                </aside>
+              </div>
+            </article>
+          }
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="action-capabilities action-section" id="capabilities">
+    <div class="action-section__heading">
+      <span class="action-kicker">04 / What sets EverLume apart</span>
+      <h2>What Sets <em>EverLume Apart</em></h2>
+      <p>
+        Agentic AI requires more than a good AI model. It needs strong engineering,
+        reliable data, secure integration and a clear understanding of how
+        businesses operate.
+      </p>
+    </div>
+    <div class="action-capability-grid">
+      @for (capability of capabilities; track capability.title; let i = $index) {
+        <article class="action-capability">
+          <div class="action-capability__top">
+            <span>0{{ i + 1 }}</span>
+            <i class="ph" [class]="capability.icon" aria-hidden="true"></i>
+          </div>
+          <h3>{{ capability.title }}</h3>
+          <span class="action-capability__enables-label">What it enables</span>
+          <p>{{ capability.enables }}</p>
+          <div class="action-capability__value">
+            <span>Business value</span>
+            <strong>{{ capability.value }}</strong>
+          </div>
+        </article>
+      }
+    </div>
+    <div class="action-capabilities__summary">
+      @for (paragraph of capabilitiesSummary; track $index) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+  </section>
+
+  <section class="action-leaders action-section" id="business-case">
+    <div class="action-section__heading">
+      <span class="action-kicker">05 / The business case</span>
+      <h2>The Business Case for <em>Enterprise Leaders</em></h2>
+      <p>{{ businessCaseIntroduction }}</p>
+    </div>
+    <div class="action-leader-grid">
+      @for (leader of leaders; track leader.role; let i = $index) {
+        <article class="action-leader">
+          <div class="action-leader__identity">
+            <span class="action-leader__number">0{{ i + 1 }}</span>
+            <div class="action-leader__icon">
+              <i class="ph" [class]="leader.icon" aria-hidden="true"></i>
+            </div>
+            <span class="action-leader__role">{{ leader.role }}</span>
+          </div>
+          <p>{{ leader.value }}</p>
+        </article>
+      }
+    </div>
+    <p class="action-leaders__conclusion">{{ businessCaseConclusion }}</p>
+  </section>
+
+  <section class="action-start action-section" id="getting-started">
+    <div class="action-start__header">
+      <div class="action-section__heading">
+        <span class="action-kicker">06 / Implementation</span>
+        <h2>Where to <em>Begin</em></h2>
+      </div>
+    </div>
+    <div class="action-timeline">
+      @for (step of gettingStarted; track $index; let i = $index) {
+        <article class="action-timeline__step">
+          <span class="action-timeline__number">0{{ i + 1 }}</span>
+          <span class="action-timeline__dot"></span>
+          <p>{{ step }}</p>
+        </article>
+      }
+    </div>
+    <div class="action-start__details">
+      @for (paragraph of gettingStartedDetails; track $index) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+    <aside class="action-start__quote">
+      <i class="ph ph-quotes" aria-hidden="true"></i>
+      <p>{{ gettingStartedEmphasis }}</p>
+    </aside>
+  </section>
+
+  <footer class="action-conclusion" id="conclusion">
+    <div class="action-conclusion__mark" aria-hidden="true">
+      <i class="ph ph-arrow-up-right"></i>
+    </div>
+    <div class="action-conclusion__copy">
+      <span class="action-kicker">From AI experimentation to AI execution</span>
+      <h2>From AI Experimentation to <em>AI Execution</em></h2>
+      @for (paragraph of conclusion; track $index) {
+        <p>{{ paragraph }}</p>
+      }
+      <p class="action-conclusion__signoff">
+        EverLume Solutions <span>— Illuminate Next.</span>
+      </p>
+    </div>
+    <a class="action-button action-button--light" routerLink="/contact-us">
+      Talk to our team
+      <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+    </a>
+  </footer>
+</main>
