@@ -105,9 +105,6 @@ export class Header implements OnInit, OnDestroy {
       ],
     },
     { label: 'Customer Delight', icon: 'ph-sparkle', link: '/customer-delight' },
-    { label: 'Career', icon: 'ph-briefcase', link: '/career' },
-    { label: 'About Us', icon: 'ph-info', link: '/about-us' },
-    { label: 'Contact Us', icon: 'ph-envelope-simple', link: '/contact-us' },
     {
       label: 'Insights',
       icon: 'ph-lightbulb',
@@ -124,6 +121,10 @@ export class Header implements OnInit, OnDestroy {
         },
       ],
     },
+    { label: 'Career', icon: 'ph-briefcase', link: '/career' },
+    { label: 'About Us', icon: 'ph-info', link: '/about-us' },
+    { label: 'Contact Us', icon: 'ph-envelope-simple', link: '/contact-us' },
+    
   ];
 
   /** Which parent index (if any) has its dropdown/accordion currently open. */
