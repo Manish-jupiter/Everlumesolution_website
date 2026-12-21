@@ -68,6 +68,14 @@ export const routes: Routes = [
     title: 'Enterprise Agentic AI: Turning Intelligence into Action | EverLume Solutions',
   },
   {
+    path: 'insights/healthcare-agentic-ai-solutions',
+    loadComponent: () =>
+      import('./insights/healthcare-agentic-ai-solutions').then(
+        (m) => m.HealthcareAgenticAiSolutions,
+      ),
+    title: 'Healthcare Agentic AI Solutions | EverLume Solutions',
+  },
+  {
     path: 'insights/article-2',
     redirectTo: 'insights/enterprise-agentic-ai-turning-intelligence-into-action',
     pathMatch: 'full',

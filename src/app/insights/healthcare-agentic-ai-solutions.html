@@ -1,0 +1,601 @@
+<main class="healthcare-article">
+  <header class="healthcare-hero">
+    <img
+      class="healthcare-hero__image"
+      src="Images/image_059.jpg"
+      alt="Healthcare professionals reviewing information on clinical monitors"
+      fetchpriority="high"
+    />
+    <div class="healthcare-hero__shade"></div>
+    <div class="healthcare-hero__content">
+      <p class="healthcare-eyebrow">
+        <span></span>
+        Healthcare Agentic AI Solutions / Insights
+      </p>
+      <h1>
+        Agentic AI for a Faster, Smarter
+        <em>Revenue Cycle</em>
+      </h1>
+      <p class="healthcare-hero__summary">
+        Everlume Solutions helps healthcare organizations accelerate cash flow,
+        reduce administrative burden, and improve financial performance with
+        Agentic AI-powered Revenue Cycle Management (RCM) services. Our AI agents
+        work alongside your revenue cycle teams to automate high-volume,
+        rules-based workflows—while keeping trained specialists in control of
+        exceptions, clinical judgment, and payer communication.
+      </p>
+      <div class="healthcare-hero__actions">
+        <a class="healthcare-button" [routerLink]="['/contact-us']">
+          Schedule a Consultation
+          <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </a>
+        <a class="healthcare-button healthcare-button--outline" [routerLink]="[]" fragment="use-cases">
+          Explore use cases
+          <i class="ph ph-arrow-down-right" aria-hidden="true"></i>
+        </a>
+      </div>
+      <div class="healthcare-hero__proof">
+        <div>
+          <strong>8 workflows</strong>
+          <span>automated end to end</span>
+        </div>
+        <div>
+          <strong>Human-in-the-loop</strong>
+          <span>on every exception</span>
+        </div>
+        <div>
+          <strong>Full audit trail</strong>
+          <span>for every action</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="healthcare-lifecycle" aria-labelledby="lifecycle-title">
+    <div class="healthcare-lifecycle__heading">
+      <h2 id="lifecycle-title">AI agents work every stage of the revenue cycle</h2>
+    </div>
+    <div class="healthcare-lifecycle__stages">
+      <article>
+        <span>01</span>
+        <strong>Patient Access</strong>
+        <small>AI agents · Eligibility</small>
+      </article>
+      <article>
+        <span>02</span>
+        <strong>Authorization</strong>
+        <small>AI agents · Prior auth</small>
+      </article>
+      <article>
+        <span>03</span>
+        <strong>Claims</strong>
+        <small>AI agents · Status checks</small>
+      </article>
+      <article>
+        <span>04</span>
+        <strong>Denials</strong>
+        <small>AI agents · Appeals</small>
+      </article>
+      <article>
+        <span>05</span>
+        <strong>AR</strong>
+        <small>AI agents · Follow-up</small>
+      </article>
+    </div>
+    <div class="healthcare-lifecycle__people">
+      <i class="ph ph-users-three" aria-hidden="true"></i>
+      <p>
+        <strong>Trained RCM specialists</strong>
+        <span>Exceptions · clinical judgment · payer communication</span>
+      </p>
+      <p>
+        Complex, urgent, or high-risk cases are routed to the right person
+        <span>Every action logged for audit and compliance</span>
+      </p>
+    </div>
+  </section>
+
+  <nav
+    #articleIndex
+    class="healthcare-index"
+    id="article-index"
+    aria-label="Article sections"
+  >
+    <span>On this page</span>
+    <div>
+      @for (item of navigation; track item.id) {
+        <a
+          [routerLink]="[]"
+          [fragment]="item.id"
+          (click)="onSectionNavigationClick()"
+        >
+          {{ item.label }}
+          <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      }
+    </div>
+  </nav>
+
+  <section class="healthcare-section healthcare-capabilities" id="capabilities">
+    <div class="healthcare-section__heading">
+      <h2>What Everlume Agents Can <em>Do for You</em></h2>
+    </div>
+    <div class="healthcare-capabilities__intro">
+      <p>
+        Everlume’s AI agents go beyond traditional automation. Instead of
+        following a fixed script, they interpret context, run multi-step
+        workflows, escalate exceptions, and coordinate tasks across your systems
+        and teams—so your specialists can focus on the work that needs human
+        judgment.
+      </p>
+      <ul class="healthcare-check-list">
+        @for (capability of capabilities; track capability) {
+          <li>
+            <i class="ph ph-check-circle" aria-hidden="true"></i>
+            <span>{{ capability }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+    <div class="healthcare-agent-model">
+      <div class="healthcare-agent-model__title">
+        <h3>How an Everlume agent works</h3>
+      </div>
+      <div class="healthcare-agent-model__steps" aria-label="Agent workflow steps">
+        @for (step of agentSteps; track step.number; let i = $index) {
+          <article>
+            <div class="healthcare-agent-model__step-top">
+              <span class="healthcare-agent-model__number">0{{ step.number }}</span>
+              <i class="ph" [class]="step.icon" aria-hidden="true"></i>
+            </div>
+            <strong>{{ step.title }}</strong>
+            <small>{{ step.detail }}</small>
+          </article>
+          @if (i < agentSteps.length - 1) {
+            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+          }
+        }
+      </div>
+      <div class="healthcare-agent-model__decision">
+        <div class="healthcare-agent-model__gateway">
+          <i class="ph ph-shield-check" aria-hidden="true"></i>
+          <p>
+            <strong>Confident and routine?</strong>
+            <span>Rules and context checked</span>
+          </p>
+        </div>
+        <div class="healthcare-agent-model__branches">
+          <div class="healthcare-agent-model__branch healthcare-agent-model__branch--yes">
+            <span>Yes</span>
+            <i class="ph ph-check-circle" aria-hidden="true"></i>
+            <p><strong>Complete and log</strong><small>Status and audit trail</small></p>
+          </div>
+          <div class="healthcare-agent-model__branch healthcare-agent-model__branch--no">
+            <span>No</span>
+            <i class="ph ph-user-focus" aria-hidden="true"></i>
+            <p><strong>Specialist review</strong><small>Routed with full context</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-use-cases" id="use-cases">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">Our Agentic AI Use Cases</span>
+        <h2>Our Agentic AI <em>Use Cases</em></h2>
+      </div>
+      <p>
+        Eight workflows across the revenue cycle, each automating the repetitive
+        steps while specialists keep control of judgment calls.
+      </p>
+    </div>
+    <div class="healthcare-workflow-list">
+      @for (workflow of workflows; track workflow.number) {
+        <article class="healthcare-workflow">
+          <div class="healthcare-workflow__rail" aria-hidden="true">
+            <span>{{ workflow.number }}</span>
+          </div>
+          <div class="healthcare-workflow__content">
+            <header class="healthcare-workflow__header">
+              <div class="healthcare-workflow__title-row">
+                <span>Use case {{ workflow.number }} of 8</span>
+                <i class="ph" [class]="workflow.icon" aria-hidden="true"></i>
+              </div>
+              <h3>{{ workflow.title }}</h3>
+              <p>{{ workflow.introduction }}</p>
+            </header>
+            <section class="healthcare-workflow__steps">
+              <span class="healthcare-workflow__label">How the workflow runs</span>
+              <h4>How it works</h4>
+              <ol>
+                @for (step of workflow.steps; track step; let i = $index) {
+                  <li>
+                    <span>0{{ i + 1 }}</span>
+                    <p>{{ step }}</p>
+                  </li>
+                }
+              </ol>
+            </section>
+            <div class="healthcare-workflow__outcomes">
+              <span class="healthcare-workflow__label">Business outcomes</span>
+              <ul>
+                @for (outcome of workflow.outcomes; track outcome) {
+                  <li>
+                    <i class="ph ph-check" aria-hidden="true"></i>
+                    <span>{{ outcome }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
+            <div class="healthcare-workflow__flow" role="list" aria-label="Workflow sequence">
+              @for (step of workflow.flow; track step) {
+                <div role="listitem">
+                  <span class="healthcare-workflow__flow-node">AI</span>
+                  <span>{{ step }}</span>
+                </div>
+              }
+            </div>
+            <div class="healthcare-workflow__review">
+              <i class="ph ph-user-focus" aria-hidden="true"></i>
+              <span>{{ workflow.review }}</span>
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-coverage" id="coverage">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">End-to-End RCM Coverage</span>
+        <h2>End-to-End RCM <em>Coverage</em></h2>
+      </div>
+      <p>
+        From first scheduling touch to final collection, agents support every
+        stage of the cycle.
+      </p>
+    </div>
+    <div class="healthcare-coverage__table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Revenue Cycle Area</th>
+            <th>Everlume Agentic AI Capability</th>
+            <th>Primary Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of coverage; track row.area) {
+            <tr>
+              <th scope="row">{{ row.area }}</th>
+              <td>{{ row.capability }}</td>
+              <td>{{ row.value }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-human" id="human-oversight">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">Human-in-the-Loop by Design</span>
+        <h2>Human-in-the-Loop <em>by Design</em></h2>
+      </div>
+      <p>
+        Healthcare revenue cycle decisions require accuracy, accountability, and
+        compliance awareness. Everlume keeps people in the loop for complex,
+        high-risk, or judgment-based decisions.
+      </p>
+    </div>
+    <div class="healthcare-human__layout">
+      <div class="healthcare-human__principles">
+        <ul class="healthcare-check-list">
+          @for (item of humanOversight; track item) {
+            <li>
+              <i class="ph ph-check-circle" aria-hidden="true"></i>
+              <span>{{ item }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+      <figure class="healthcare-human__visual">
+        <img
+          src="Images/image_044.jpg"
+          alt="Healthcare professional using a mobile device"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+    </div>
+    <div class="healthcare-human__flow" role="group" aria-label="Work routing process">
+      <span class="healthcare-workflow__label">Where the work goes</span>
+      <div class="healthcare-human__flow-track">
+        <svg
+          class="healthcare-human__flow-wires healthcare-human__flow-wires--desktop"
+          viewBox="0 0 1000 274"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <marker id="healthcare-flow-arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0 0 8 4 0 8Z" fill="#55cda5" />
+            </marker>
+            <marker id="healthcare-flow-arrow-orange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0 0 8 4 0 8Z" fill="#f3a24b" />
+            </marker>
+          </defs>
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--teal" d="M309 43 H346" marker-end="url(#healthcare-flow-arrow-teal)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--teal" d="M654 43 H691" marker-end="url(#healthcare-flow-arrow-teal)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--orange" d="M500 84 V128" marker-end="url(#healthcare-flow-arrow-orange)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--feedback" d="M346 172 H154 V84" marker-end="url(#healthcare-flow-arrow-orange)" />
+        </svg>
+        <svg
+          class="healthcare-human__flow-wires healthcare-human__flow-wires--mobile"
+          viewBox="0 0 400 400"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <marker id="healthcare-flow-mobile-arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0 0 8 4 0 8Z" fill="#55cda5" />
+            </marker>
+            <marker id="healthcare-flow-mobile-arrow-orange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0 0 8 4 0 8Z" fill="#f3a24b" />
+            </marker>
+          </defs>
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--teal" d="M200 83 V116" marker-end="url(#healthcare-flow-mobile-arrow-teal)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--orange" d="M200 223 V248" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--teal" d="M200 248 H96 V261" marker-end="url(#healthcare-flow-mobile-arrow-teal)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--orange" d="M200 248 H304 V261" marker-end="url(#healthcare-flow-mobile-arrow-orange)" />
+          <path class="healthcare-human__flow-wire healthcare-human__flow-wire--feedback" d="M220 306 H20 V41 H40" marker-end="url(#healthcare-flow-mobile-arrow-orange)" />
+        </svg>
+        <div class="healthcare-human__flow-start">
+          <span class="healthcare-human__flow-icon" aria-hidden="true">
+            <i class="ph ph-inbox"></i>
+          </span>
+          <p><strong>Incoming work</strong></p>
+        </div>
+        <div class="healthcare-human__flow-agent">
+          <span class="healthcare-human__flow-icon" aria-hidden="true">
+            <i class="ph ph-robot"></i>
+          </span>
+          <p><strong>AI agents</strong><span>rules + context</span></p>
+        </div>
+        <span class="healthcare-human__flow-branch-label">Exceptions</span>
+        <div class="healthcare-human__flow-done">
+          <span class="healthcare-human__flow-icon" aria-hidden="true">
+            <i class="ph ph-check-circle"></i>
+          </span>
+          <p><strong>Done</strong><span>logged</span></p>
+        </div>
+        <div class="healthcare-human__flow-exception">
+          <span class="healthcare-human__flow-icon" aria-hidden="true">
+            <i class="ph ph-user-focus"></i>
+          </span>
+          <p><strong>RCM specialists</strong></p>
+        </div>
+        <div class="healthcare-human__flow-note">
+          <i class="ph ph-arrows-clockwise" aria-hidden="true"></i>
+          <span>decisions refine the rules</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-systems" id="systems">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">Built to Connect to Your Systems</span>
+        <h2>Built to Connect to <em>Your Systems</em></h2>
+      </div>
+      <p>
+        Agents work inside the systems your teams already use, in four layers
+        with security and observability running through all of them.
+      </p>
+    </div>
+    <div class="healthcare-architecture">
+      @for (layer of systemLayers; track layer.title; let i = $index) {
+        <article>
+          <span class="healthcare-architecture__number">0{{ i + 1 }}</span>
+          <div class="healthcare-architecture__identity">
+            <i class="ph" [class]="layer.icon" aria-hidden="true"></i>
+            <div>
+              <h3>{{ layer.title }}</h3>
+              <p>{{ layer.subtitle }}</p>
+            </div>
+          </div>
+          <ul>
+            @for (item of layer.items; track item) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </article>
+      }
+      <div class="healthcare-architecture__security">
+        <i class="ph ph-shield-check" aria-hidden="true"></i>
+        <p>
+          <strong>Security, Privacy and Observability</strong>
+          <span>Across every layer</span>
+        </p>
+        <div>
+          <span>IAM</span><span>Encryption</span><span>Audit</span><span>SIEM</span><span>Monitoring</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="healthcare-integrations">
+      <div class="healthcare-integrations__heading">
+        <h3>Integration targets</h3>
+      </div>
+      <div class="healthcare-integrations__grid">
+        @for (group of integrations; track group.title; let i = $index) {
+          <article>
+            <div class="healthcare-integrations__title">
+              <span>0{{ i + 1 }}</span>
+              <i class="ph" [class]="group.icon" aria-hidden="true"></i>
+            </div>
+            <h4>{{ group.title }}</h4>
+            <ul>
+              @for (item of group.items; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-governance" id="governance">
+    <div class="healthcare-section__heading">
+      <span class="healthcare-kicker">Governance, Security and Compliance</span>
+      <h2>Governance, Security <em>and Compliance</em></h2>
+      <p>
+        Designed HIPAA-first, with PHI protection by default. Every agent action
+        has a risk tier, a policy check, and an audit record.
+      </p>
+    </div>
+    <div class="healthcare-risk">
+      <span class="healthcare-workflow__label">Risk tiers for agent actions</span>
+      <div class="healthcare-risk__grid">
+        @for (tier of riskTiers; track tier.title; let i = $index) {
+          <article [class]="'healthcare-risk__tier healthcare-risk__tier--' + (i + 1)">
+            <div class="healthcare-risk__tier-mark">
+              <span>0{{ i + 1 }}</span>
+              <i class="ph" [class]="tier.icon" aria-hidden="true"></i>
+            </div>
+            <h3>{{ tier.title }}</h3>
+            <p>{{ tier.description }}</p>
+          </article>
+        }
+      </div>
+      <p class="healthcare-risk__note">
+        Human checkpoints are explicit: complex medical-necessity cases and
+        peer-to-peer scheduling in prior auth, high-value or precedent-setting
+        appeals, coding overrides above a risk threshold, and unusual credit
+        balances. Client rules are encoded as policy, for example “no auto-appeal
+        above a set amount without review.”
+      </p>
+    </div>
+    <div class="healthcare-safeguards">
+      @for (group of safeguards; track group.title) {
+        <article>
+          <div class="healthcare-safeguards__title">
+            <i class="ph" [class]="group.icon" aria-hidden="true"></i>
+            <h3>{{ group.title }}</h3>
+          </div>
+          
+          <ul>
+            @for (item of group.items; track item) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-audience" id="who-we-serve">
+    <div class="healthcare-section__heading">
+      <span class="healthcare-kicker">Who We Serve</span>
+      <h2>Who <em>We Serve</em></h2>
+      <p>
+        Everlume supports healthcare organizations seeking to modernize revenue
+        cycle operations.
+      </p>
+    </div>
+    <ul class="healthcare-audience__list">
+      @for (audience of audiences; track audience; let i = $index) {
+        <li>
+          <span>0{{ i + 1 }}</span>
+          {{ audience }}
+        </li>
+      }
+    </ul>
+  </section>
+
+  <section class="healthcare-section healthcare-differentiators">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">Why Everlume Solutions</span>
+        <h2>Why Everlume <em>Solutions</em></h2>
+      </div>
+    </div>
+    <div class="healthcare-differentiators__grid">
+      @for (item of differentiators; track item.title; let i = $index) {
+        <article>
+          <span>0{{ i + 1 }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="healthcare-section healthcare-pilot" id="pilot">
+    <div class="healthcare-section__heading healthcare-section__heading--wide">
+      <div>
+        <span class="healthcare-kicker">Start With a Focused Pilot</span>
+        <h2>Start With a Focused <em>Pilot</em></h2>
+      </div>
+      <p>
+        Prove the value on one workflow before you scale. Scope, success metrics,
+        and timeline are agreed with your team up front.
+      </p>
+    </div>
+    <div class="healthcare-pilot__steps">
+      @for (step of pilotSteps; track step.number) {
+        <article>
+          <span>{{ step.number }}</span>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <footer class="healthcare-cta">
+    <div class="healthcare-cta__mark" aria-hidden="true">
+      <i class="ph ph-arrow-up-right"></i>
+    </div>
+    <div>
+      <span class="healthcare-kicker">Healthcare Agentic AI Solutions</span>
+      <h2>Let’s Modernize Your <em>Revenue Cycle</em></h2>
+      <p>
+        Everlume Solutions helps healthcare organizations deploy Agentic AI
+        across the revenue cycle—reducing manual effort, improving
+        follow-through, and protecting revenue. Start a pilot or schedule a
+        consultation to discuss your RCM challenges, workflow gaps, and
+        automation opportunities.
+      </p>
+     
+    </div>
+
+    <div class="healthcare-cta__actions">
+      <a class="healthcare-button" [routerLink]="['/contact-us']">
+        Start a Pilot
+        <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+      </a>
+      <a class="healthcare-button healthcare-button--outline" [routerLink]="['/contact-us']">
+        Schedule a Consultation
+        <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+  @if (showBackToMenu()) {
+    <button
+      class="article-back-to-menu"
+      type="button"
+      (click)="returnToNavigationMenu()"
+    >
+      <i class="ph ph-arrow-up" aria-hidden="true"></i>
+      Back to menu
+    </button>
+  }
+</main>

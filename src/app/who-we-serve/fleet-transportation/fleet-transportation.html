@@ -1,0 +1,426 @@
+<article class="fleet-page">
+  <section class="fleet-hero" aria-labelledby="fleet-hero-title">
+    <div class="fleet-hero__backdrop" aria-hidden="true">
+      <span class="fleet-hero__glow fleet-hero__glow--one"></span>
+      <span class="fleet-hero__glow fleet-hero__glow--two"></span>
+      <span class="fleet-hero__grid"></span>
+    </div>
+
+    <div class="fleet-container fleet-hero__layout">
+      <div class="fleet-hero__copy">
+        <span class="fleet-eyebrow fleet-eyebrow--light">
+          <i class="ph ph-sparkle" aria-hidden="true"></i>
+          Agentic AI · Fleet &amp; Transportation
+        </span>
+        <h1 id="fleet-hero-title">
+          Your fleet.
+          <span>Connected. Intelligent. In control.</span>
+        </h1>
+        <p class="fleet-hero__lede">
+          Move beyond disconnected fleet systems and manual coordination. Everlume brings
+          intelligence and action together across fleet operations, compliance, safety, cost
+          management and the entire vehicle lifecycle.
+        </p>
+        <div class="fleet-hero__actions">
+          <a class="fleet-button fleet-button--primary" href="#fleet-capabilities">
+            Explore fleet AI solutions
+            <i class="ph ph-arrow-down-right" aria-hidden="true"></i>
+          </a>
+          <a class="fleet-button fleet-button--outline" href="#fleet-lifecycle">
+            Discover our approach
+            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+        <p class="fleet-hero__note">
+          <i class="ph ph-check-circle" aria-hidden="true"></i>
+          Built around your existing systems. Designed for enterprise operations.
+        </p>
+      </div>
+
+      <div class="fleet-orbit" aria-label="Fleet intelligence connects assets, safety, cost and operations">
+        <div class="fleet-orbit__ring fleet-orbit__ring--outer"></div>
+        <div class="fleet-orbit__ring fleet-orbit__ring--inner"></div>
+        <span class="fleet-orbit__route fleet-orbit__route--one"></span>
+        <span class="fleet-orbit__route fleet-orbit__route--two"></span>
+        <span class="fleet-orbit__route fleet-orbit__route--three"></span>
+        <div class="fleet-orbit__center">
+          <i class="ph ph-truck" aria-hidden="true"></i>
+          <strong>Fleet<br />intelligence</strong>
+          <span>One connected view</span>
+        </div>
+        <div class="fleet-orbit__node fleet-orbit__node--asset">
+          <i class="ph ph-truck" aria-hidden="true"></i>
+          <span>Asset intelligence</span>
+        </div>
+        <div class="fleet-orbit__node fleet-orbit__node--safety">
+          <i class="ph ph-shield-check" aria-hidden="true"></i>
+          <span>Compliance &amp; safety</span>
+        </div>
+        <div class="fleet-orbit__node fleet-orbit__node--cost">
+          <i class="ph ph-chart-line-up" aria-hidden="true"></i>
+          <span>Cost optimization</span>
+        </div>
+        <div class="fleet-orbit__node fleet-orbit__node--operations">
+          <i class="ph ph-steering-wheel" aria-hidden="true"></i>
+          <span>Operations</span>
+        </div>
+        <span class="fleet-orbit__spark fleet-orbit__spark--one"></span>
+        <span class="fleet-orbit__spark fleet-orbit__spark--two"></span>
+      </div>
+    </div>
+
+    <!-- <a class="fleet-hero__scroll" href="#fleet-challenge" aria-label="Scroll to the fleet operations challenge">
+      <i class="ph ph-arrow-down" aria-hidden="true"></i>
+    </a> -->
+  </section>
+
+  <div class="fleet-trust" aria-label="Our solution principles">
+    <div class="fleet-container fleet-trust__items">
+      @for (signal of trustSignals; track signal) {
+        <span><i class="ph ph-check" aria-hidden="true"></i>{{ signal }}</span>
+      }
+    </div>
+  </div>
+
+  <section class="fleet-section fleet-challenge" id="fleet-challenge" aria-labelledby="fleet-challenge-title">
+    <div class="fleet-container fleet-challenge__layout">
+      <div class="fleet-section__intro fleet-challenge__intro">
+        <span class="fleet-eyebrow">The operational challenge</span>
+        <h2 id="fleet-challenge-title">
+          Your fleet generates data.
+          <span>Is your operation acting on it?</span>
+        </h2>
+        <p>
+          Enterprise fleet operations span multiple departments, partners, platforms and
+          thousands of individual decisions. Telematics, maintenance systems, fuel cards,
+          compliance tools, financial platforms and dispatch applications each provide a
+          piece of the picture.
+        </p>
+        <p>
+          The challenge is connecting those pieces and coordinating what happens next. Teams
+          still spend significant effort chasing information, reconciling records, following
+          up on exceptions and moving work between systems.
+        </p>
+      </div>
+
+      <aside class="fleet-friction">
+        <div class="fleet-friction__heading">
+          <span class="fleet-friction__icon"><i class="ph ph-warning-circle" aria-hidden="true"></i></span>
+          <div>
+            <span class="fleet-kicker">Where work gets stuck</span>
+            <h3>Where operational friction accumulates</h3>
+          </div>
+        </div>
+        <ul>
+          @for (point of frictionPoints; track point) {
+            <li><i class="ph ph-arrow-up-right" aria-hidden="true"></i>{{ point }}</li>
+          }
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-section--tint" id="fleet-approach" aria-labelledby="fleet-approach-title">
+    <div class="fleet-container">
+      <header class="fleet-section__heading">
+        <span class="fleet-eyebrow">The Everlume approach</span>
+        <h2 id="fleet-approach-title">From fleet visibility to <span>intelligent execution</span></h2>
+        <p>
+          Agentic AI creates an intelligent orchestration layer across your existing fleet
+          ecosystem. It understands operational context, coordinates workflows, recommends
+          decisions and executes permitted actions with appropriate human oversight.
+        </p>
+      </header>
+
+      <div class="fleet-principles">
+        @for (principle of principles; track principle.title; let index = $index) {
+          <article class="fleet-principle">
+            <span class="fleet-principle__number">0{{ index + 1 }}</span>
+            <span class="fleet-icon"><i class="ph {{ principle.icon }}" aria-hidden="true"></i></span>
+            <h3>{{ principle.title }}</h3>
+            <p>{{ principle.description }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-lifecycle" id="fleet-lifecycle" aria-labelledby="fleet-lifecycle-title">
+    <div class="fleet-container">
+      <header class="fleet-section__heading">
+        <span class="fleet-eyebrow">End-to-end fleet intelligence</span>
+        <h2 id="fleet-lifecycle-title">Intelligence across the <span>entire fleet lifecycle</span></h2>
+        <p>
+          Fleet performance is not determined by one system or department. It emerges from the
+          decisions made throughout the asset lifecycle. Everlume connects those decisions into
+          a continuous operating model.
+        </p>
+      </header>
+
+      <div class="fleet-lifecycle__track">
+        @for (stage of lifecycle; track stage.number) {
+          <article class="fleet-lifecycle__stage">
+            <div class="fleet-lifecycle__marker">
+              <span>{{ stage.number }}</span>
+              <i class="ph {{ stage.icon }}" aria-hidden="true"></i>
+            </div>
+            <span class="fleet-kicker">{{ stage.number }} / {{ stage.phase }}</span>
+            <h3>{{ stage.title }}</h3>
+            <p>{{ stage.description }}</p>
+          </article>
+        }
+      </div>
+      <p class="fleet-lifecycle__note">
+        <i class="ph ph-infinity" aria-hidden="true"></i>
+        <strong>One connected lifecycle.</strong> Every operational event can inform the next decision.
+      </p>
+    </div>
+  </section>
+
+  <section
+    class="fleet-section fleet-capabilities-section"
+    id="fleet-capabilities"
+    aria-labelledby="fleet-capabilities-title"
+  >
+    <div class="fleet-container">
+      <header class="fleet-capabilities__intro">
+        <div>
+          <span class="fleet-eyebrow">Agentic AI capabilities</span>
+          <h2 id="fleet-capabilities-title">
+            Purpose-built intelligence for
+            <span>complex fleet operations</span>
+          </h2>
+        </div>
+        <p class="fleet-capabilities__lede">
+          Deploy focused AI agents around high-value operational workflows. Each agent works
+          within defined policies, integrates with existing applications and coordinates with
+          people when judgment is required.
+        </p>
+      </header>
+
+      <div class="fleet-capability-grid">
+        @for (capability of capabilities; track capability.number) {
+          <article class="fleet-capability">
+            <div class="fleet-capability__head">
+              <span class="fleet-capability__number">{{ capability.number }}</span>
+              <span class="fleet-capability__icon">
+                <i class="ph {{ capability.icon }}" aria-hidden="true"></i>
+              </span>
+              <span class="fleet-capability__label">Fleet agent</span>
+            </div>
+            <h3>{{ capability.title }}</h3>
+            <p class="fleet-capability__description">{{ capability.description }}</p>
+            <ul class="fleet-capability__actions">
+              @for (action of capability.actions; track action) {
+                <li><i class="ph ph-check" aria-hidden="true"></i>{{ action }}</li>
+              }
+            </ul>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-agentic" aria-labelledby="fleet-agentic-title">
+    <div class="fleet-container">
+      <div class="fleet-agentic__panel">
+        <div class="fleet-agentic__copy">
+          <span class="fleet-eyebrow fleet-eyebrow--light">Beyond traditional automation</span>
+          <h2 id="fleet-agentic-title">Not another dashboard.<br /><span>An intelligent layer that gets work done.</span></h2>
+          <p>
+            Traditional systems record transactions and display information. Agentic AI can
+            interpret the situation, determine the next permitted step and coordinate execution
+            across multiple systems.
+          </p>
+          <p>
+            Humans remain accountable for critical decisions. Agents handle repetitive
+            coordination, information gathering and policy-based execution.
+          </p>
+          <a class="fleet-button fleet-button--primary" href="#fleet-contact">
+            Discuss your use case
+            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <ol class="fleet-agent-flow">
+          @for (step of agentFlow; track step.title; let index = $index) {
+            <li>
+              <span>0{{ index + 1 }}</span>
+              <div>
+                <h3>{{ step.title }}</h3>
+                <p>{{ step.description }}</p>
+              </div>
+              @if (!$last) {
+                <i class="ph ph-arrow-down" aria-hidden="true"></i>
+              }
+            </li>
+          }
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-integrations" aria-labelledby="fleet-integrations-title">
+    <div class="fleet-container fleet-integrations__layout">
+      <header class="fleet-integrations__story">
+        <div>
+          <span class="fleet-eyebrow fleet-eyebrow--light">Enterprise integration</span>
+          <h2 id="fleet-integrations-title">
+            Work with the systems your fleet
+            <span>already depends on</span>
+          </h2>
+          <p>
+            Modern fleet operations rarely run on one platform. Everlume's integration-first
+            approach connects existing systems rather than requiring organizations to replace
+            their technology investments.
+          </p>
+        </div>
+        <span class="fleet-integrations__orbit" aria-hidden="true"></span>
+      </header>
+
+      <div class="fleet-integration-map">
+        <div class="fleet-integration-map__topline">
+          <span><i class="ph ph-broadcast" aria-hidden="true"></i> Connected fleet systems</span>
+          <span>{{ integrations.length }} integration categories</span>
+        </div>
+        <div class="fleet-integration-map__heading">
+          <span class="fleet-icon"><i class="ph ph-circles-three-plus" aria-hidden="true"></i></span>
+          <div>
+            <h3>A connected fleet technology ecosystem</h3>
+            <p>Illustrative integration categories — actual connectivity depends on available APIs, permissions and vendor capabilities.</p>
+          </div>
+        </div>
+        <div class="fleet-integration-tags">
+          @for (integration of integrations; track integration) {
+            <span><i class="ph ph-plugs-connected" aria-hidden="true"></i>{{ integration }}</span>
+          }
+        </div>
+        <div class="fleet-integration-core">
+          <span class="fleet-integration-core__icon"><i class="ph ph-brain" aria-hidden="true"></i></span>
+          <div>
+            <span class="fleet-kicker">The intelligence layer</span>
+            <h3>Everlume Intelligent Orchestration Layer</h3>
+            <p>AI agents · Workflow orchestration · Enterprise APIs · Decision intelligence · Human approvals · Audit and governance</p>
+          </div>
+        </div>
+        <p class="fleet-integration-map__note">
+          <span class="fleet-integration-map__note-icon">
+            <i class="ph ph-arrows-left-right" aria-hidden="true"></i>
+          </span>
+          <span>Connect data, applications, people and operational decisions through a governed architecture.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-section--tint" aria-labelledby="fleet-outcomes-title">
+    <div class="fleet-container">
+      <header class="fleet-section__heading">
+        <span class="fleet-eyebrow">Business outcomes</span>
+        <h2 id="fleet-outcomes-title">Measure success in operational outcomes, <span>not AI activity</span></h2>
+        <p>
+          Every implementation begins with business priorities and measurable baselines. The
+          objective is to improve the way work gets done.
+        </p>
+      </header>
+
+      <div class="fleet-outcomes">
+        @for (outcome of outcomes; track outcome.title) {
+          <article class="fleet-outcome">
+            <span class="fleet-icon"><i class="ph {{ outcome.icon }}" aria-hidden="true"></i></span>
+            <h3>{{ outcome.title }}</h3>
+            <p>{{ outcome.description }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-governance" aria-labelledby="fleet-governance-title">
+    <div class="fleet-container">
+      <header class="fleet-section__heading">
+        <span class="fleet-eyebrow">Enterprise trust</span>
+        <h2 id="fleet-governance-title">Autonomous where appropriate.<br /><span>Accountable at every step.</span></h2>
+        <p>
+          Fleet decisions can affect safety, finances, regulatory obligations and business
+          continuity. Our approach puts governance into the architecture from the beginning.
+        </p>
+      </header>
+
+      <div class="fleet-governance__grid">
+        @for (item of governance; track item.title) {
+          <article class="fleet-governance__card">
+            <span class="fleet-icon"><i class="ph {{ item.icon }}" aria-hidden="true"></i></span>
+            <div>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-delivery" id="fleet-delivery" aria-labelledby="fleet-delivery-title">
+    <div class="fleet-container">
+      <header class="fleet-section__heading">
+        <span class="fleet-eyebrow">Our delivery approach</span>
+        <h2 id="fleet-delivery-title">Start with a real operational problem.<br /><span>Scale with evidence.</span></h2>
+        <p>
+          We work with your business and technology teams to identify opportunities, establish
+          the architecture and introduce agentic capabilities in manageable stages.
+        </p>
+      </header>
+
+      <div class="fleet-delivery__grid">
+        @for (stage of deliveryStages; track stage.title; let index = $index) {
+          <article class="fleet-delivery__card">
+            <span class="fleet-delivery__number">0{{ index + 1 }}</span>
+            <span class="fleet-icon"><i class="ph {{ stage.icon }}" aria-hidden="true"></i></span>
+            <h3>{{ stage.title }}</h3>
+            <p>{{ stage.description }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-section fleet-section--tint fleet-faq" aria-labelledby="fleet-faq-title">
+    <div class="fleet-container fleet-faq__layout">
+      <header class="fleet-section__intro">
+        <span class="fleet-eyebrow">Frequently asked questions</span>
+        <h2 id="fleet-faq-title">Questions about Agentic AI <span>for fleet operations</span></h2>
+        <p>Explore how intelligent agents can work alongside your existing fleet systems and teams.</p>
+      </header>
+
+      <div class="fleet-faq__list">
+        @for (faq of faqs; track faq.question; let index = $index) {
+          <details class="fleet-faq__item" [open]="index === 0">
+            <summary>
+              <span>{{ faq.question }}</span>
+              <i class="ph ph-plus" aria-hidden="true"></i>
+            </summary>
+            <p>{{ faq.answer }}</p>
+          </details>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet-contact" id="fleet-contact" aria-labelledby="fleet-contact-title">
+    <div class="fleet-container fleet-contact__inner">
+      <div>
+        <span class="fleet-eyebrow fleet-eyebrow--light">Let's Build together</span>
+        <h2 id="fleet-contact-title">Ready to make your fleet operations <span>More Intelligent.</span></h2>
+        <p>
+          Let's identify where Agentic AI can simplify your fleet operations, connect fragmented workflows and deliver measurable business value.
+        </p>
+      </div>
+      <a class="fleet-button fleet-button--primary" routerLink="/contact-us">
+        Connect with Everlume Solutions
+        <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+      </a>
+      <span class="fleet-contact__watermark" aria-hidden="true"><i class="ph ph-truck"></i></span>
+    </div>
+  </section>
+</article>

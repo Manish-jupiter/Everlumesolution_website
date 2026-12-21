@@ -98,6 +98,7 @@ export class Header implements OnInit, OnDestroy {
       icon: 'ph-users-three',
       children: [
         { label: 'Healthcare', icon: 'ph-first-aid-kit', link: '/who-we-serve/healthcare' },
+         { label: 'Fleet Transportation', icon: 'ph-truck', link: '/who-we-serve/fleet-transportation' },
         { label: 'Banking', icon: 'ph-bank', link: '/who-we-serve/banking' },
         { label: 'Telecom', icon: 'ph-broadcast', link: '/who-we-serve/telecom' },
         { label: 'Retail', icon: 'ph-shopping-bag', link: '/who-we-serve/retail' },
@@ -119,6 +120,11 @@ export class Header implements OnInit, OnDestroy {
           icon: 'ph-article',
           link: '/insights/enterprise-agentic-ai-turning-intelligence-into-action',
         },
+        // {
+        //   label: 'Healthcare Agentic AI Solutions',
+        //   icon: 'ph-first-aid-kit',
+        //   link: '/insights/healthcare-agentic-ai-solutions',
+        // },
       ],
     },
     { label: 'Career', icon: 'ph-briefcase', link: '/career' },

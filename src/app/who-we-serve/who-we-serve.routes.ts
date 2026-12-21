@@ -132,6 +132,14 @@ export const routes: Routes = [
         loadComponent: () => import('./telecom/telecom').then((m) => m.Telecom),
       },
       {
+        path: 'fleet-transportation',
+        loadComponent: () =>
+          import('./fleet-transportation/fleet-transportation').then(
+            (m) => m.FleetTransportation,
+          ),
+        title: 'Fleet & Transportation Agentic AI | EverLume Solutions',
+      },
+      {
         path: 'retail',
         loadComponent: () => import('./retail/retail').then((m) => m.Retail),
       },
