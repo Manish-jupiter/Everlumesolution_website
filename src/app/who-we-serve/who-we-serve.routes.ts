@@ -132,7 +132,7 @@ export const routes: Routes = [
         loadComponent: () => import('./telecom/telecom').then((m) => m.Telecom),
       },
       {
-        path: 'fleet-transportation',
+        path: 'fleet-intelligence',
         loadComponent: () =>
           import('./fleet-transportation/fleet-transportation').then(
             (m) => m.FleetTransportation,

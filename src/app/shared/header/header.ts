@@ -98,7 +98,7 @@ export class Header implements OnInit, OnDestroy {
       icon: 'ph-users-three',
       children: [
         { label: 'Healthcare', icon: 'ph-first-aid-kit', link: '/who-we-serve/healthcare' },
-         { label: 'Fleet Transportation', icon: 'ph-truck', link: '/who-we-serve/fleet-transportation' },
+        { label: 'Fleet Intelligence', icon: 'ph-truck', link: '/who-we-serve/fleet-intelligence' },
         { label: 'Banking', icon: 'ph-bank', link: '/who-we-serve/banking' },
         { label: 'Telecom', icon: 'ph-broadcast', link: '/who-we-serve/telecom' },
         { label: 'Retail', icon: 'ph-shopping-bag', link: '/who-we-serve/retail' },

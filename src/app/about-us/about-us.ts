@@ -77,7 +77,20 @@ export class AboutUs {
             'Sidhartha completed his graduation from Delhi University and the AMP program from IIM- Bangalore. Sidhartha is an avid reader, equally fascinated by Darśana Śāstra and western philosophy, and spends his free time oscillating from Radhakrishnan to Wittgenstein',
           ],
         },
-        {
+       
+      {
+          name: 'Debraj Ganguly',
+          title: 'Chief Revenue Officer',
+          image: 'Images/Debraj.png',
+          paragraphs: [
+            'Debraj brings over 25 years of experience building businesses, growing strategic accounts, and leading technology and business transformation engagements across the United States. His career spans portfolio management, global consulting, business acquisition, growth and M&A strategy.',
+            'Having held leadership positions at R Systems, Tech Mahindra, Cognizant, and UST, Debraj has built a healthcare practice from the ground up, secured large-scale strategic engagements, turned around underperforming businesses, and led global teams of over 300 professionals. He has worked extensively with leading Health Plans and Care Delivery Systems, combining commercial acumen with delivery expertise to build enduring client partnerships.',
+            'Debraj is passionate about thought leadership in the economics of technology adoption and the evolving role of AI in enterprise operations. He enjoys challenging conventional business models and exploring how emerging technologies can reshape service delivery and create competitive advantage.',
+            'As Chief Revenue Officer at Everlume Solutions, Debraj leads growth strategy, sales, marketing, strategic alliances, and client engagement, with a focus on building a differentiated market presence and a scalable, profitable business.',
+            'An alumnus of IIT Kharagpur and IIM Calcutta, Debraj has also completed an executive program in AI Business Strategy at Johns Hopkins University. Based in Northern California, he is an avid tennis player with a keen interest in clinical medicine and geopolitics, and an active advocate of scientific skepticism, rational inquiry, and evidence-based thinking.',
+          ],
+        },
+         {
           name: 'Sanjeev Sethi',
           title: 'CFO',
           image: 'Images/SanjeevSethi.jpg',
@@ -85,6 +98,17 @@ export class AboutUs {
             'Sanjeev is a senior finance leader and Chartered Accountant with around 40 years of extensive experience across industry and consulting organizations. Over the course of his distinguished career, he has advised and led organizations across a broad spectrum of corporate finance, fund raising, IPOs, investor relations, financial management, accounting, audit, and direct and indirect taxation.',
             'With deep expertise in financial strategy, corporate governance, regulatory compliance, and stakeholder management, Sanjeev brings a strong commercial perspective to business leadership. His experience in managing complex financial matters and capital-market initiatives enables him to provide strategic financial stewardship while supporting sustainable growth, operational excellence, and long-term enterprise value creation.',
             'As CFO, Sanjeev plays a key role in strengthening the company\'s financial foundation, supporting strategic growth initiatives, and ensuring sound financial governance.',
+          ],
+        },
+        {
+          name: 'Mantosh Singh',
+          title: 'Senior Vice President, Data & AI',
+          image: 'Images/Mantoshsingh.jpeg',
+          paragraphs: [
+            'Mantosh Singh is Senior Vice President, Data and AI at Everlume Solutions, where he leads enterprise data modernization, production agentic AI, and strategic partner growth. With more than 20 years of technology leadership, he works with C-suite executives to move AI programs out of pilot mode and into measurable P&L impact. Previously, he led AI product growth at Element Fleet Management, delivering DigiAdvisorTM, which cut repair times by 52% and won 2026 Autotech Breakthrough awards.',
+            'Earlier, Mantosh spent two decades in enterprise technology, rising to Associate Vice President, where he led a global organization of more than 200 data scientists, AI engineers, and analytics specialists.',
+            'His teams helped over 250 organizations, including more than 80 financial institutions, and grew the Anagram interaction analytics framework to $2M ARR. Based in the Greater Toronto Area, he advises North American CEOs, CIOs, CTOs, and COOs on production agentic AI, enterprise governance, and AI scale economics.',
+            'Trademark and Affiliation Notice: DigiAdvisorTM and Element ONETM are trademarks of Element Fleet Management. All other product, platform, and company names mentioned (including Anagram, Fin AI, HappyRobot, Nexidia, NICE, and AWS) are trademarks or registered trademarks of their respective owners. Element Fleet Management and other referenced organizations have no affiliation with, and do not sponsor or endorse, Everlume Solutions. All references to prior roles, products, and outcomes are strictly for biographical purposes.',
           ],
         },
         {
