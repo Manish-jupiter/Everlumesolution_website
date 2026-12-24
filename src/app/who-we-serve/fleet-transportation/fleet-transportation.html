@@ -22,11 +22,19 @@
           management and the entire vehicle lifecycle.
         </p>
         <div class="fleet-hero__actions">
-          <a class="fleet-button fleet-button--primary" href="#fleet-capabilities">
+          <a
+            class="fleet-button fleet-button--primary"
+            href="#fleet-lifecycle"
+            (click)="scrollToSection($event, 'fleet-lifecycle')"
+          >
             Explore fleet AI solutions
             <i class="ph ph-arrow-down-right" aria-hidden="true"></i>
           </a>
-          <a class="fleet-button fleet-button--outline" href="#fleet-lifecycle">
+          <a
+            class="fleet-button fleet-button--outline"
+            href="#fleet-approach"
+            (click)="scrollToSection($event, 'fleet-approach')"
+          >
             Discover our approach
             <i class="ph ph-arrow-right" aria-hidden="true"></i>
           </a>
@@ -236,10 +244,10 @@
             Humans remain accountable for critical decisions. Agents handle repetitive
             coordination, information gathering and policy-based execution.
           </p>
-          <a class="fleet-button fleet-button--primary" href="#fleet-contact">
+          <!-- <a class="fleet-button fleet-button--primary" href="#fleet-contact">
             Discuss your use case
             <i class="ph ph-arrow-right" aria-hidden="true"></i>
-          </a>
+          </a> -->
         </div>
 
         <ol class="fleet-agent-flow">

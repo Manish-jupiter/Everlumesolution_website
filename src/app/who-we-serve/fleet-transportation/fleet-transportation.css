@@ -23,6 +23,7 @@
 
 .fleet-section {
   padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+  scroll-margin-top: 110px;
 }
 
 .fleet-section--tint {

@@ -33,6 +33,18 @@ interface FleetFaq {
   styleUrl: './fleet-transportation.css',
 })
 export class FleetTransportation {
+  scrollToSection(event: Event, sectionId: string): void {
+    event.preventDefault();
+
+    const section = document.getElementById(sectionId);
+    if (!section) {
+      return;
+    }
+
+    history.replaceState(null, '', `#${sectionId}`);
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
   readonly trustSignals = [
     'Business-first AI',
     'Connected enterprise systems',

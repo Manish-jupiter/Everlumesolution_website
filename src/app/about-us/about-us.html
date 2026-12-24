@@ -119,8 +119,9 @@
           }
         </nav>
 
-        <!-- Right panel -->
-        <div class="about-tabs__panels">
+        <!-- Right panels -->
+        <div class="about-tabs__content">
+          <div class="about-tabs__panels">
           @for (tab of tabs; track tab.id; let i = $index) {
             <article
               class="about-panel"
@@ -204,9 +205,30 @@
                 }
               </div>
             </article>
+            
+          }
+          </div>
+
+          @if (tabs[activeIndex()]?.id === 'management') {
+            <div class="about-tabs__panels about-tabs__panels--notice">
+              <div class="about-panel__notice-card">
+                <p>
+                  <strong>Trademark and Affiliation Notice:</strong>
+                  DigiAdvisorTM and Element ONETM are trademarks of Element Fleet Management.
+                  All other product, platform, and company names mentioned (including Anagram,
+                  Fin AI, HappyRobot, Nexidia, NICE, and AWS) are trademarks or registered
+                  trademarks of their respective owners. Element Fleet Management and other
+                  referenced organizations have no affiliation with, and do not sponsor or
+                  endorse, Everlume Solutions. All references to prior roles, products, and
+                  outcomes are strictly for biographical purposes.
+                </p>
+              </div>
+            </div>
           }
         </div>
+        
       </div>
+      
     </div>
   </section>
 
