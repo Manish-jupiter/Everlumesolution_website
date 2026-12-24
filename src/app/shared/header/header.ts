@@ -120,11 +120,11 @@ export class Header implements OnInit, OnDestroy {
           icon: 'ph-article',
           link: '/insights/enterprise-agentic-ai-turning-intelligence-into-action',
         },
-        // {
-        //   label: 'Healthcare Agentic AI Solutions',
-        //   icon: 'ph-first-aid-kit',
-        //   link: '/insights/healthcare-agentic-ai-solutions',
-        // },
+        {
+          label: 'Healthcare Agentic AI Solutions',
+          icon: 'ph-first-aid-kit',
+          link: '/insights/healthcare-agentic-ai-solutions',
+        },
       ],
     },
     { label: 'Career', icon: 'ph-briefcase', link: '/career' },

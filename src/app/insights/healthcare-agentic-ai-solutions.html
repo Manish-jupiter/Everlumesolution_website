@@ -2,8 +2,8 @@
   <header class="healthcare-hero">
     <img
       class="healthcare-hero__image"
-      src="Images/image_059.jpg"
-      alt="Healthcare professionals reviewing information on clinical monitors"
+      src="Images/healthcare-fresh-clinical.jpg"
+      alt="Healthcare professional reviewing clinical information"
       fetchpriority="high"
     />
     <div class="healthcare-hero__shade"></div>
@@ -93,6 +93,15 @@
         <span>Every action logged for audit and compliance</span>
       </p>
     </div>
+    <figure class="healthcare-inline-visual healthcare-inline-visual--lifecycle">
+      <img
+        src="Images/healthcare-fresh-meeting.jpg"
+        alt="Revenue cycle and healthcare operations team collaborating"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>RCM specialists and AI agents working across the revenue cycle</figcaption>
+    </figure>
   </section>
 
   <nav
@@ -137,6 +146,15 @@
         }
       </ul>
     </div>
+    <figure class="healthcare-context-visual healthcare-context-visual--capabilities">
+      <img
+        src="Images/healthcare-fresh-clinical-team.jpg"
+        alt="Healthcare professional using a laptop with a stethoscope"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Connected intelligence across clinical and revenue cycle work</figcaption>
+    </figure>
     <div class="healthcare-agent-model">
       <div class="healthcare-agent-model__title">
         <h3>How an Everlume agent works</h3>
@@ -191,6 +209,15 @@
         steps while specialists keep control of judgment calls.
       </p>
     </div>
+    <figure class="healthcare-inline-visual healthcare-inline-visual--use-cases">
+      <img
+        src="Images/healthcare-fresh-data.jpg"
+        alt="Healthcare revenue cycle and operational analytics dashboard"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Purpose-built agents for repetitive, multi-step RCM workflows</figcaption>
+    </figure>
     <div class="healthcare-workflow-list">
       @for (workflow of workflows; track workflow.number) {
         <article class="healthcare-workflow">
@@ -258,6 +285,15 @@
         stage of the cycle.
       </p>
     </div>
+    <figure class="healthcare-inline-visual healthcare-inline-visual--coverage">
+      <img
+        src="Images/healthcare-fresh-rcm-coverage.jpg"
+        alt="Healthcare clinical team moving through a hospital corridor"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Revenue cycle coverage aligned to the needs of healthcare organizations</figcaption>
+    </figure>
     <div class="healthcare-coverage__table-wrap">
       <table>
         <thead>
@@ -305,8 +341,8 @@
       </div>
       <figure class="healthcare-human__visual">
         <img
-          src="Images/image_044.jpg"
-          alt="Healthcare professional using a mobile device"
+          src="Images/healthcare-fresh-patient-care.jpg"
+          alt="Stethoscope for healthcare clinical and patient support"
           loading="lazy"
           decoding="async"
         />
@@ -398,6 +434,15 @@
         with security and observability running through all of them.
       </p>
     </div>
+    <figure class="healthcare-context-visual healthcare-context-visual--systems">
+      <img
+        src="Images/healthcare-fresh-enterprise-systems.jpg"
+        alt="Enterprise server systems and network infrastructure"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Designed to connect with your existing enterprise and healthcare platforms</figcaption>
+    </figure>
     <div class="healthcare-architecture">
       @for (layer of systemLayers; track layer.title; let i = $index) {
         <article>
@@ -460,6 +505,15 @@
         has a risk tier, a policy check, and an audit record.
       </p>
     </div>
+    <figure class="healthcare-context-visual healthcare-context-visual--governance">
+      <img
+        src="Images/healthcare-fresh-security.jpg"
+        alt="Digital security and privacy controls"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Healthcare safeguards with policy, privacy and compliance controls</figcaption>
+    </figure>
     <div class="healthcare-risk">
       <span class="healthcare-workflow__label">Risk tiers for agent actions</span>
       <div class="healthcare-risk__grid">
@@ -557,6 +611,15 @@
         </article>
       }
     </div>
+    <figure class="healthcare-inline-visual healthcare-inline-visual--pilot">
+      <img
+        src="Images/healthcare-fresh-pilot.jpg"
+        alt="Team planning a focused healthcare implementation pilot"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Define scope, success measures and implementation with the client team</figcaption>
+    </figure>
   </section>
 
   <footer class="healthcare-cta">
@@ -577,10 +640,10 @@
     </div>
 
     <div class="healthcare-cta__actions">
-      <a class="healthcare-button" [routerLink]="['/contact-us']">
+      <!-- <a class="healthcare-button" [routerLink]="['/contact-us']">
         Start a Pilot
         <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
-      </a>
+      </a> -->
       <a class="healthcare-button healthcare-button--outline" [routerLink]="['/contact-us']">
         Schedule a Consultation
         <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
