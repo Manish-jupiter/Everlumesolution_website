@@ -125,6 +125,11 @@ export class Header implements OnInit, OnDestroy {
           icon: 'ph-first-aid-kit',
           link: '/insights/healthcare-agentic-ai-solutions',
         },
+        {
+          label: 'Agentic AI Investment & Value Realization Framework',
+          icon: 'ph-chart-line-up',
+          link: '/insights/agentic-ai-investment-value-realization-framework',
+        },
       ],
     },
     { label: 'Career', icon: 'ph-briefcase', link: '/career' },
